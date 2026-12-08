@@ -1,0 +1,35 @@
+# Separate git repositories (Impulse-FONV = the port's fork, OpenNevada-Android = reference clone)
+/Impulse-FONV/
+/OpenNevada-Android/
+
+# Toolchain: rebuilt by tools/toolchain/setup.sh (~7 GB)
+/toolchain/
+
+# Fetched references: momusdigital/fnv_decomp build/units.json + image_check.json
+/refs/
+
+# Retail game data and anything derived from FalloutNV.exe. Never commit or publish.
+/work/
+/out/
+/DLC/
+/mods/
+*.esm
+*.esp
+*.bsa
+*.nam
+*.exe
+*.apk
+*.dds
+*.nif
+*.jsonl
+*.gpr
+*.rep/
+generated/
+startup_image.h
+FalloutPrefs*.ini*
+Fallout*.ini*
+
+# Logs and caches
+*.log
+__pycache__/
+*.pyc
